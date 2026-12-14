@@ -1,48 +1,36 @@
 <p align="center">
-  <img src="HuNaoAutoDL/Resources/AppIcon-1024.png" width="128" alt="胡闹AutoDL 图标">
+  <img src="HuNaoAutoDL/Resources/AppIcon-1024.png" width="112" alt="AutoDL监控器">
 </p>
 
-<h1 align="center">胡闹AutoDL v2</h1>
+<h1 align="center">AutoDL监控器</h1>
 
-<p align="center"><strong>哎呀，这简直是胡！闹！</strong></p>
-
-<p align="center">一个 AutoDL 实例监控与自动开机工具，提供原生 macOS 版与 Windows 桌面版。<br>盯住空闲显卡，出现即开机，顺便把余额、内存、存储和账单都整理明白。</p>
+<p align="center">查看 GPU 库存、接收空卡提醒、管理实例和账单。</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/macOS-15%2B-000000?style=flat-square&logo=apple&logoColor=white" alt="macOS 15+">
-  <img src="https://img.shields.io/badge/Apple%20Silicon-arm64-6e56cf?style=flat-square" alt="Apple Silicon">
-  <img src="https://img.shields.io/badge/Windows-10%2F11%20x64-0078d4?style=flat-square&logo=windows&logoColor=white" alt="Windows 10/11 x64">
-  <img src="https://img.shields.io/badge/Swift-6-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift 6">
-  <img src="https://img.shields.io/badge/macOS-1.3.0-34c759?style=flat-square" alt="macOS Version 1.3.0">
+  <a href="https://github.com/zhuhaoxiang1/CrazyAutoDL-v2/releases/download/v1.4.0/AutoDL-Monitor-1.4.0-mac-universal.dmg"><img src="https://img.shields.io/badge/macOS-下载%20DMG-238636?style=for-the-badge&logo=apple&logoColor=white" alt="下载 Mac 版 DMG"></a>
+  <a href="https://github.com/zhuhaoxiang1/CrazyAutoDL-v2/releases/download/v1.4.0/AutoDL-Monitor-1.4.0-win-x64.exe"><img src="https://img.shields.io/badge/Windows-下载%20EXE-0969DA?style=for-the-badge&logo=windows&logoColor=white" alt="下载 Windows 版 EXE"></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/zhuhaoxiang1/CrazyAutoDL-v2/releases/latest">
-    <img src="https://img.shields.io/badge/下载-macOS%20v1.3.0-34c759?style=for-the-badge&logo=apple&logoColor=white" alt="下载 macOS 版">
-  </a>
-  <a href="https://github.com/A2ureeE/CrazyAutoDL/releases/download/v1.2.0/HuNaoAutoDL-1.2.0-win-x64.exe">
-    <img src="https://img.shields.io/badge/上游旧版-Windows%20v1.2.0-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="下载上游 Windows 旧版">
-  </a>
-</p>
+## 下载 v1.4.0
 
----
+| 你的电脑 | 推荐下载 | 其他格式 |
+| --- | --- | --- |
+| macOS 15 及以上 · Apple 芯片或 Intel | [**下载 Mac 版 DMG**](https://github.com/zhuhaoxiang1/CrazyAutoDL-v2/releases/download/v1.4.0/AutoDL-Monitor-1.4.0-mac-universal.dmg) | [ZIP 压缩包](https://github.com/zhuhaoxiang1/CrazyAutoDL-v2/releases/download/v1.4.0/AutoDL-Monitor-1.4.0-mac-universal.zip) |
+| Windows 10 / 11 · x64 | [**下载 Windows 安装包 EXE**](https://github.com/zhuhaoxiang1/CrazyAutoDL-v2/releases/download/v1.4.0/AutoDL-Monitor-1.4.0-win-x64.exe) | [免安装 ZIP](https://github.com/zhuhaoxiang1/CrazyAutoDL-v2/releases/download/v1.4.0/AutoDL-Monitor-1.4.0-win-x64-portable.zip) |
 
-## 胡闹AutoDL 是什么
+**Mac** 打开 DMG，把「AutoDL监控器」拖到「应用程序」文件夹。
 
-AutoDL 的闲置 GPU 就像食堂最后一份糖醋排骨：犹豫几秒，就没了。
+**Windows** 运行 EXE 安装。使用免安装版时，请先解压整个 ZIP，再打开 `win-unpacked` 文件夹中的 `AutoDL监控器.exe`。
 
-胡闹AutoDL 是一个常驻系统托盘的 AutoDL 监控小工具。它会按你设定的节奏轮询目标实例所在的 GPU 池，一旦发现空闲显卡，立刻通知你，或者直接帮你把实例开机。没有网页标签页，没有反复刷新，也没有 Keychain 密码弹窗。
+[查看 SHA-256 校验值](https://github.com/zhuhaoxiang1/CrazyAutoDL-v2/releases/download/v1.4.0/SHA256SUMS.txt) · Mac 版使用本地签名，未经 Apple 公证。Windows 版没有发布者签名。首次打开时系统可能提示安全警告。
 
-- **双平台源码**：macOS v2 使用原生 SwiftUI 与 Liquid Glass 界面；Windows 保留上游 Electron 版，尚未移植本次自动克隆与快速扫描功能。
-- **Liquid Glass 界面**：深色极光背景、玻璃卡片与柔和光效；macOS 版支持全局字号缩放。
-- **本地优先**：Token 只保存在本机，所有数据只在你的电脑与 AutoDL 之间流动。
-- **测试数据模式**：以内置演示数据离线预览完整界面。
+[全部版本及发布说明](https://github.com/zhuhaoxiang1/CrazyAutoDL-v2/releases) · [反馈问题](https://github.com/zhuhaoxiang1/CrazyAutoDL-v2/issues)
 
-macOS `v1.3.0` 新增区域自动克隆、克隆订单核对保护，以及 1 / 3 秒轮询选项。完整记录见 [CHANGELOG.md](CHANGELOG.md)。
+两端都支持目标主机监控、空卡提醒和账单查询。Mac 版另有多账号、Pro 实例、自动克隆和自动创建。Intel Mac 和 Windows 尚未完成真机验证。
 
 ## 界面预览
 
-> 以下截图均使用内置演示数据生成，不包含任何真实账户信息。截图来自 macOS 版，Windows 版采用相同的界面布局。
+> 以下截图均使用内置演示数据生成，不包含任何真实账户信息。截图来自早期 macOS 版，当前界面和 Windows 版有所不同。
 
 ### 监控台
 
@@ -89,37 +77,9 @@ macOS `v1.3.0` 新增区域自动克隆、克隆订单核对保护，以及 1 / 
 | 本地 Token | macOS 写入 `0600` 权限文件，不触发 Keychain 弹窗；Windows 使用 DPAPI 加密保存 |
 | 演示模式 | `--demo` 启动参数，使用内置数据离线展示界面 |
 
-## 系统要求
+## 从源码构建
 
-### macOS
-
-- macOS 15 Sequoia 或更高版本
-- Apple Silicon（arm64）
-- Xcode Command Line Tools（提供 `swiftc`、`codesign` 等命令）
-
-> 当前构建脚本只产出 arm64 应用，不提供 Intel 版本。
-
-### Windows
-
-- Windows 10 或 Windows 11（x64）
-- 无需安装 .NET、Node.js 或任何运行库
-
-## 构建与运行
-
-### 直接下载
-
-如果不想自己编译，可以前往 [Releases](https://github.com/zhuhaoxiang1/CrazyAutoDL-v2/releases/latest) 下载最新版本：
-
-| 平台 | 文件 | 说明 |
-| --- | --- | --- |
-| macOS v2 | [`HuNaoAutoDL-1.3.0-arm64.dmg`](https://github.com/zhuhaoxiang1/CrazyAutoDL-v2/releases/download/v1.3.0/HuNaoAutoDL-1.3.0-arm64.dmg) / [`.zip`](https://github.com/zhuhaoxiang1/CrazyAutoDL-v2/releases/download/v1.3.0/HuNaoAutoDL-1.3.0-arm64.zip) | 要求 macOS 15 及以上、Apple Silicon；校验值见同一 Release 的 `SHA256SUMS.txt` |
-| Windows 上游旧版 | [`HuNaoAutoDL-1.2.0-win-x64.exe`](https://github.com/A2ureeE/CrazyAutoDL/releases/download/v1.2.0/HuNaoAutoDL-1.2.0-win-x64.exe) | 来自原项目，不含本次 macOS v2 更新 |
-
-macOS 应用使用 ad-hoc 签名、没有经过 Apple 公证，首次打开时系统可能会拦截。请在 Finder 中右键应用选择「打开」，或前往「系统设置 → 隐私与安全性」点击「仍要打开」。
-
-Windows 安装包没有购买代码签名证书，SmartScreen 可能提示「Windows 已保护你的电脑」。点击「更多信息 → 仍要运行」即可完成安装。安装包内的更新元数据（`latest.yml`）随构建一起生成，用于后续的应用内更新。
-
-Windows 安装包 SHA-256：`f7265fc41ad9bdd6912244e7e38e514103b8be4d0bbb68c5e5f3388dcfff47de`
+下方指令对应仓库中的公开源码。v1.4.0 的部分更新只包含在上方的安装包中。要直接使用应用，请按系统下载对应文件。
 
 ### 从源码构建 macOS
 
@@ -182,9 +142,9 @@ npm run dist
 
 ### 3. 打开自动开机
 
-在监控台右侧的「自动开机」卡片中开启开关。之后只要目标 GPU 池出现空闲卡，应用就会尝试开机，并发送本地通知。
+在 macOS 菜单栏或 Windows 系统托盘中开启「自动开机」。之后只要目标 GPU 池出现空闲卡，应用就会尝试开机，并发送本地通知。
 
-- 默认每 15 秒检查一次。macOS 可在设置中选择 1 / 3 / 10 / 15 / 30 / 60 秒，Windows 使用 8–120 秒滑杆。1–3 秒适合短时间抢卡，长期使用建议 10–15 秒。
+- 默认每 3 秒检查一次目标主机。在设置中可选择 1、3 或 5 秒。
 - 自动开机失败后，会等待 60 秒再重试，避免连续请求接口。
 - 关闭自动开机时，发现空闲卡仍会提醒，但不会自动操作。
 
@@ -235,7 +195,7 @@ macOS 版本点击菜单栏图标会弹出快捷面板，Windows 版本右键点
 ## 数据与隐私
 
 - macOS：Token 保存在 `~/Library/Application Support/HuNaoAutoDL/session.token`，文件权限 `0600`，目录权限 `0700`，并标记为不参与备份。不使用 Keychain，因此不会反复弹出系统密码框。
-- Windows：Token 使用系统 DPAPI 加密后写入 `%APPDATA%\胡闹AutoDL\config.json`（不可用时回退为本地文件）。设置、监控目标与更新时间也保存在同一文件中。
+- Windows：Token 使用系统 DPAPI 加密后写入 `%APPDATA%\AutoDL监控器\config.json`（不可用时回退为本地文件）。设置、监控目标与更新时间也保存在同一文件中。
 - 应用只向 `https://www.autodl.com` 发起账户请求；本版本不含更新检查，不访问其他服务器。
 - 通知由系统本地通知框架发送（macOS UserNotifications / Windows Toast），不上传设备信息。
 - 退出登录会同时删除本地 Token，并清空内嵌登录网页的 Cookie、缓存与站点数据。
@@ -318,19 +278,19 @@ CrazyAutoDL/
 
 **为什么收不到通知？**
 
-请先在「设置」中允许通知，并确认应用仍在运行。macOS 的「系统设置 → 通知 → 胡闹AutoDL」中也需要允许横幅；Windows 的「设置 → 系统 → 通知」中需要允许胡闹AutoDL。自动开机成功、自动开机失败、发现空闲卡与余额不足都会尝试发送通知。
+请先在「设置」中允许通知，并确认应用仍在运行。macOS 的「系统设置 → 通知 → AutoDL监控器」中也需要允许横幅；Windows 的「设置 → 系统 → 通知」中需要允许AutoDL监控器。自动开机成功、自动开机失败、发现空闲卡与余额不足都会尝试发送通知。
 
 **Windows 安装时出现 SmartScreen 提示怎么办？**
 
-Windows 版没有购买代码签名证书，SmartScreen 会显示「Windows 已保护你的电脑」。点击「更多信息 → 仍要运行」即可。安装包由本仓库源码构建，可对照 Release 页面中的 `latest.yml` 与上方 SHA-256 校验文件。
+Windows 安装包没有发布者签名。请确认下载来源并核对 [SHA-256 校验值](https://github.com/zhuhaoxiang1/CrazyAutoDL-v2/releases/download/v1.4.0/SHA256SUMS.txt)。
 
 **Windows 版把 Token 存在哪里？**
 
-`%APPDATA%\胡闹AutoDL\config.json`，Token 使用 Windows DPAPI 加密，只能由当前 Windows 用户解密。退出登录会立即删除该 Token。
+`%APPDATA%\AutoDL监控器\config.json`，Token 使用 Windows DPAPI 加密，只能由当前 Windows 用户解密。退出登录会立即删除该 Token。
 
 **关闭窗口后应用退出了吗？**
 
-没有。macOS 与 Windows 都会保留菜单栏 / 托盘进程，自动开机监控继续运行。需要完全退出时，请使用托盘菜单中的「退出胡闹AutoDL」。
+没有。macOS 与 Windows 都会保留菜单栏 / 托盘进程，自动开机监控继续运行。需要完全退出时，请使用托盘菜单中的「退出AutoDL监控器」。
 
 **会自动释放实例吗？**
 
@@ -339,10 +299,6 @@ Windows 版没有购买代码签名证书，SmartScreen 会显示「Windows 已�
 **Token 会被上传吗？**
 
 不会。Token 只写入本地文件，请求直接发往 AutoDL。macOS 使用权限为 `0600` 的本地文件，Windows 使用 DPAPI 加密；仓库中不包含任何凭证，演示模式也不读取真实 Token。
-
-**为什么没有 Intel 版本？**
-
-构建脚本固定为 `arm64-apple-macosx15.0`。如需 Intel 版本，需要自行修改脚本中的 target 并重新编译，目前未做兼容性验证。
 
 **使用这个工具会导致封号吗？**
 
